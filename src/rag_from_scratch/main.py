@@ -1,4 +1,4 @@
-from retriever.document_retriver import pdf_retriver , text_retriever
+from ingestion.document_retriver import pdf_retriver , text_retriever
 from embedding.embedding_model import embedding_model
 
 
