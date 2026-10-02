@@ -1,3 +1,3 @@
 
-from ingestion.chunking import char_chunking , token_chunking
+from ingestion.chunking import chunk_documents
 from ingestion.document_retriver import load_docs
