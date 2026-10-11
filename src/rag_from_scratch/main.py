@@ -1,3 +1,8 @@
-from ingestion import chunk_documents , load_docs 
-from vector_database import 
-
+from app.rag import rag
+while True:
+    
+    query = input("enter your message press q to quit")
+    if query.lower() == 'q':
+        break
+    output = rag(query)
+    print(output)

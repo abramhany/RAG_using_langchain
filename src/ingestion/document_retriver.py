@@ -24,9 +24,9 @@ def load_docs():
                                      loader_cls=TextLoader,
                                      show_progress = True)
 
-    documents.extend(pdf_loader.load())
-    documents.extend(txt_loader.load())
-    documents.extend(md_loader.load())
+    documents.extend(pdf_loader.lazy_load())
+    documents.extend(txt_loader.lazy_load())
+    documents.extend(md_loader.lazy_load())
 
     """for f in data_path.iterdir():
         if f.is_file():

@@ -1,10 +1,12 @@
-from embedding.embedding_model import embedding_model
+from models import get_embedding_model
 from langchain_chroma import Chroma
 from .chromadb_create import database_path
 from config.settings import settings
+emb = get_embedding_model()
+
 def get_vector_store():
 
-    emb = embedding_model()
+
 
     return Chroma(
         persist_directory = str(database_path),
