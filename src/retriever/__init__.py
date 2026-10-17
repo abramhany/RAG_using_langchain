@@ -1,1 +1,0 @@
-from retriever.relevant_doc import relevant_doc
