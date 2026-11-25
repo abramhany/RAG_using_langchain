@@ -44,7 +44,7 @@ slider_val = st.slider("Select a value for the number of docments to retrieve", 
 option = st.selectbox(
     "Choose a search method:",
     ['similarity','mmr','similarity_score_threshold'],
-    index=0  # Pre-selects "Clothing"
+    index=0  
 )
 if question:
     st.session_state.messages.append({"role": "user", "content": question})
