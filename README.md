@@ -1,4 +1,5 @@
-# RAG From Scratch
+# RAG_using_langchain
+
 
 A Streamlit retrieval-augmented generation (RAG) application that answers questions using documents stored in a local Chroma vector database. Answers are generated with Groq and the retrieved document text is shown as evidence in the sidebar.
 
